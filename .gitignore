@@ -1,16 +1,9 @@
-# Never commit session cookies, tokens, or local debug files
 storage_state.json
-
-storage_state.b64.txt
-
-.env
-
-*.png
-
-*debug*.json
-
-*debug*.txt
-
+*.env
+.env*
 __pycache__/
-
+*.pyc
 .venv/
+*.png
+*.jpg
+*.jpeg
